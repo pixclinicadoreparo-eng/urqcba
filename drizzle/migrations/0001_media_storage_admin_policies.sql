@@ -1,0 +1,4 @@
+CREATE POLICY "Admin reads media" ON storage.objects FOR SELECT TO authenticated USING (bucket_id = 'media' AND public.has_role(auth.uid(), 'admin'));
+CREATE POLICY "Admin uploads media" ON storage.objects FOR INSERT TO authenticated WITH CHECK (bucket_id = 'media' AND public.has_role(auth.uid(), 'admin'));
+CREATE POLICY "Admin updates media" ON storage.objects FOR UPDATE TO authenticated USING (bucket_id = 'media' AND public.has_role(auth.uid(), 'admin')) WITH CHECK (bucket_id = 'media' AND public.has_role(auth.uid(), 'admin'));
+CREATE POLICY "Admin deletes media" ON storage.objects FOR DELETE TO authenticated USING (bucket_id = 'media' AND public.has_role(auth.uid(), 'admin'));

@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795049972688,
+      "tag": "0000_urquiza_tech_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795265288879,
+      "tag": "0001_media_storage_admin_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795265345756,
+      "tag": "0002_site_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795529078975,
+      "tag": "0003_site_settings_address_map",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795715455445,
+      "tag": "0004_service_order_parts",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795716273582,
+      "tag": "0005_site_settings_warranty_terms",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795876273478,
+      "tag": "0006_track_order_balance",
+      "breakpoints": true
+    }
+  ]
+}
